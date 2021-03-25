@@ -4,7 +4,7 @@
 
 * Create a working static website with html and css (let it be minimal and working)
 
-# Website should have :
+### Website should have :
 
 * A brief intro of c++ , history and founder 
 
@@ -18,7 +18,7 @@
 
 * Make another linked website with just important definitions
 
- **End Goal**
+ # **End Goal**
  
 > Having competitive programming solutions ,and having built up a community and a discord server to discuss about it ,and also an email server sending coding questions every week on a particular day 
 
